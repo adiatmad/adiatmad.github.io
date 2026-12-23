@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Dinar Adiatma, open mapping</title>
-<meta name="description" content="Dinar Adiatma helps local teams make and publish their own maps, from drone flights and phone surveys to open web maps.">
+<meta name="description" content="Dinar Adiatma trains local teams to run their own mapping, from the field plan and drone flights to the online map.">
 <meta property="og:title" content="Dinar Adiatma, open mapping">
-<meta property="og:description" content="I help local teams make and publish their own maps.">
-<meta property="og:image" content="https://adiatmad.github.io/bali.jpg">
+<meta property="og:description" content="I help local teams run their own mapping, from the field plan to the online map.">
+<meta property="og:image" content="https://adiatmad.github.io/training.jpg">
 <meta property="og:url" content="https://adiatmad.github.io/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
@@ -17,7 +17,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}h1,h2,h3,p,ul,dl,dd,figure{margin:0}
 h1,h2{line-height:1.08;font-weight:800;text-wrap:balance}
-a{color:var(--link);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration-thickness:3px}a:active{text-decoration-style:double}a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 .in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
 figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
 </style>
@@ -30,21 +30,21 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
 .top h1{font-size:clamp(34px,4.4vw,52px)}
 .top .say{font-size:clamp(19px,1.9vw,23px);line-height:1.4;margin-top:16px;font-weight:600}
 .top p+p{margin-top:16px;max-width:46ch}
-.top a{color:var(--pin)}.top a:focus-visible{outline-color:var(--pin)}
-.top img{width:100%;height:100%;min-height:clamp(300px,48vw,600px);object-fit:cover;object-position:64% 50%}
-.cap{border-bottom:1px solid var(--line)}.cap p{font-size:14px;color:var(--soft);padding-block:12px}
+.top a{color:var(--pin);display:inline-block;padding-block:9px;margin-right:22px}.top a:focus-visible{outline-color:var(--pin)}
+.top img{width:100%;height:100%;min-height:clamp(300px,48vw,600px);object-fit:cover;object-position:80% 30%}
+.cap{border-bottom:1px solid var(--line)}.cap p{font-size:14px;color:var(--soft);padding-block:12px}.cap a{display:inline-block;padding-block:12px;margin-block:-12px}
 @media(max-width:700px){.top{grid-template-columns:1fr}.top img{order:-1;min-height:0;height:64vw}}
 </style>
 <header class="top">
   <div>
     <h1>Dinar Adiatma</h1>
-    <p class="say">I help local teams make and publish their own maps.</p>
-    <p>I work full time at the Humanitarian OpenStreetMap Team (HOT) and live in Indonesia. I plan field mapping, train people to collect data with phones and small drones, process the images, and publish the result as an open map.</p>
-    <p><a href="https://github.com/adiatmad">GitHub: adiatmad</a></p>
+    <p class="say">I help local teams run their own mapping, from the field plan to the online map.</p>
+    <p>I work full time at the Humanitarian OpenStreetMap Team (HOT) and live in Indonesia. I train people who are not map specialists to collect data with phones and small drones, process the images, and publish the result as an open map.</p>
+    <p><a href="https://www.linkedin.com/in/adiatmad/">Message me on LinkedIn</a><a href="https://github.com/adiatmad">See my code on GitHub</a></p>
   </div>
-  <img src="bali.jpg" alt="Satellite map of Mount Agung in Bali. Red, magenta and yellow hazard zones surround the crater. Yellow pins mark assembly points along the coast.">
+  <img src="training.jpg" width="1536" height="1030" fetchpriority="high" alt="Dinar Adiatma, in a red Humanitarian OpenStreetMap Team shirt, uses a phone outdoors while a group around him follows on their own phones. The other people are blurred.">
 </header>
-<div class="cap"><div class="in"><p>A web map I built for Tulamben village, on the slope of Mount Agung in Bali. Yellow tents are assembly points. Data: BPBD Karangasem, 2025. Satellite image: Esri. <a href="https://umap.hotosm.org/en/map/route-evacuation-in-tulamben-village-karangasem-ba_1382">Open the live map</a></p></div></div>
+<div class="cap"><div class="in"><p>Field mapping practice with phones. The other people are blurred for their privacy.</p></div></div>
 
 <style>
 .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(40px,5vw,72px);border-bottom:1px solid var(--line);align-items:start}
@@ -52,8 +52,9 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
 .job dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin-top:22px;align-items:baseline}
 .job dt{font-size:clamp(30px,3.4vw,42px);font-weight:800;line-height:1.1;text-align:right}
 .job dd{color:var(--soft)}.job .me{border-top:1px solid var(--line);padding-top:14px;margin-top:22px}
-.job ul{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 22px}.job li a{display:inline-block;padding-block:8px}
-.job figure img{width:100%;border:1px solid var(--line)}
+.job ul{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 22px}.job li a{display:inline-block;padding-block:9px}
+.job figure img{width:100%;height:auto;border:1px solid var(--line)}.job figure .next{margin-top:28px}
+figcaption a{display:inline-block;padding-block:12px;margin-block:-12px}
 @media(max-width:700px){.job{grid-template-columns:1fr}}
 </style>
 <main class="in">
@@ -64,7 +65,7 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
     <p>Villages around Mount Agung had old, static maps. In 2025 HOT trained the Karangasem disaster agency (BPBD), and the agency worked with villagers, who sent photos and locations of routes and safe points through WhatsApp.</p>
     <dl>
       <dt>5</dt><dd>villages with evacuation maps in the Agung Volcano Contingency Plan</dd>
-      <dt>1,000+</dt><dd>routes, safe points and key buildings mapped by local people</dd>
+      <dt>1,000+</dt><dd>data points on routes, safe points and key buildings, collected by the agency and villagers</dd>
       <dt>11</dt><dd>BPBD staff trained in phone mapping, drone mapping and web maps</dd>
     </dl>
     <p class="me"><b>My part:</b> technical and training lead. I also built the web maps linked on this page, and I am a co-author of the project article on PreventionWeb, the UN disaster risk site. Harry Mahardhika led the project. BPBD and the villages collected the data.</p>
@@ -90,13 +91,15 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
       <li><b>Hand over</b><span>Maps in the contingency plan, copies in village offices</span></li>
     </ol></div>
     <figcaption>How the Bali project ran, September 2025 to January 2026.</figcaption>
+    <img class="next" src="bali.jpg" width="1280" height="853" loading="lazy" alt="Satellite map of Mount Agung in Bali. Red, magenta and yellow hazard zones surround the crater. Yellow pins mark assembly points along the coast.">
+    <figcaption>The web map I built for Tulamben village. Yellow tents are assembly points. Data: BPBD Karangasem, 2025. Satellite image: Esri. <a href="https://umap.hotosm.org/en/map/route-evacuation-in-tulamben-village-karangasem-ba_1382">Open the live map</a></figcaption>
   </figure>
 </section>
 
 <section class="job">
   <div>
     <h2>A mangrove map that a foundation uses for monitoring</h2>
-    <p>KEHATI and SALAKA replant mangroves on the Banten coast, which the 2018 tsunami hit. Map4Mangrove put their drone images, field surveys and carbon estimates into one web map that both organisations use for monitoring and reports.</p>
+    <p>KEHATI and SALAKA replant mangroves on the Banten coast, which the 2018 tsunami hit. Map4Mangrove put their drone images, field surveys and carbon estimates into one web map that both organisations use for monitoring and reports. Students now update the map themselves, and SALAKA has run its own training for other organisations.</p>
     <dl>
       <dt>5</dt><dd>mangrove sites, 14 hectares, on one map</dd>
       <dt>2</dt><dd>days of training for future trainers: partners, officials, lecturers and students</dd>
@@ -105,11 +108,33 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
     <p class="me"><b>My part:</b> technical and training lead, with colleagues from HOT's Asia-Pacific hub. I also wrote the online course, with AI assistance. PT Asahimas Chemical funds the replanting.</p>
     <ul>
       <li><a href="https://umap.hotosm.org/id/map/map4mangrove-dashboard-v02_2301">Open the live map (Indonesian)</a></li>
-      <li><a href="https://www.hotosm.org/es/proyectos/test-1/">Project page at HOT</a></li>
+      <li><a href="https://www.hotosm.org/en/projects/map4mangrove-indonesia/">Project page at HOT</a></li>
       <li><a href="https://learn.hotosm.org/course/map4mangrove-en">Online course (18 hours)</a></li>
     </ul>
   </div>
-  <figure><img src="mangrove.jpg" alt="Map of the Banten coast with five dark blue tree pins at the mangrove sites"><figcaption>The five mangrove sites. Map: Map4Mangrove Dashboard, © OpenStreetMap contributors.</figcaption></figure>
+  <figure><img src="mangrove.jpg" width="900" height="600" loading="lazy" alt="Map of the Banten coast with five dark blue tree pins at the mangrove sites"><figcaption>The five mangrove sites. Map: Map4Mangrove Dashboard, © OpenStreetMap contributors.</figcaption></figure>
+</section>
+
+<section class="job">
+  <div>
+    <h2>A free course on field mapping, in Indonesian</h2>
+    <p>Solusi Pemetaan End-to-End is HOT's online course for disaster preparedness and response. Learners collect, check and manage field data as a team, with open tools. It has seven chapters and takes about 16 hours.</p>
+    <p class="me"><b>My part:</b> I led the course. Rizky Hadwiyanti and Ponciano da Costa de Jesus teach it with me.</p>
+    <ul><li><a href="https://learn.hotosm.org/course/e2e-id">Open the course (Indonesian)</a></li></ul>
+  </div>
+  <figure>
+    <style>
+    .kit{border-top:3px solid var(--ink)}.kit div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 20px;padding-block:13px;border-bottom:1px solid var(--line)}
+    .job .kit{display:block;margin-top:0}.job .kit dt{font-size:17px;line-height:1.4;font-weight:600;text-align:left}
+    </style>
+    <dl class="kit">
+      <div><dt>Field Tasking Manager</dt><dd>Divides the field work between mappers</dd></div>
+      <div><dt>ChatMap</dt><dd>Turns locations and photos from a chat into a map</dd></div>
+      <div><dt>Drone Tasking Manager</dt><dd>Divides an area into drone flights</dd></div>
+      <div><dt>KoboToolbox</dt><dd>Collects survey answers on a phone</dd></div>
+    </dl>
+    <figcaption>The four tools in the course, and what each one does.</figcaption>
+  </figure>
 </section>
 
 <section class="job">
@@ -120,18 +145,18 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
     <p class="me"><b>My part:</b> my own open-source project. The automated tests pass. A full run on a partner's laptop has not been recorded yet.</p>
     <ul><li><a href="https://github.com/adiatmad/dronetm-progress-mosaic">Code and guide on GitHub</a></li></ul>
   </div>
-  <figure><img src="app.jpg" alt="The app window: nine drone tasks in a list, seven finished, and a preview of the joined image with two gaps"><figcaption>The real app, shown with made-up test images. The two gaps are areas not flown yet.</figcaption></figure>
+  <figure><img src="app.jpg" width="1172" height="720" loading="lazy" alt="The app window: nine drone tasks in a list, seven finished, and a preview of the joined image with two gaps"><figcaption>The real app, shown with made-up test images. The two gaps are areas not flown yet.</figcaption></figure>
 </section>
 </main>
 
 <style>
 .more{background:var(--sea);color:#eef5f6;padding-block:clamp(36px,5vw,64px)}
-.more h2{font-size:clamp(25px,2.6vw,32px)}.more a{color:var(--pin);font-weight:600}.more a:focus-visible{outline-color:var(--pin)}
+.more h2{font-size:clamp(25px,2.6vw,32px)}.more a{color:var(--pin);font-weight:600;display:inline-block;padding-block:9px}.more a:focus-visible{outline-color:var(--pin)}
 .more ul{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
-.more li p{margin-top:4px;color:#c9dade}.more .note{margin-top:32px;max-width:70ch;color:#c9dade}
+.more li p{margin-top:0;color:#c9dade}.more .note{margin-top:32px;max-width:70ch;color:#c9dade}
 @media(max-width:700px){.more ul{grid-template-columns:1fr}}
 </style>
-<footer class="more"><div class="in">
+<section class="more"><div class="in">
   <h2>Smaller tools for checking and finding data</h2>
   <ul>
     <li><a href="https://github.com/adiatmad/M4S-field-data-checker">Field data checker</a><p>Finds missing answers, duplicates and wrong locations in KoboToolbox surveys before the data reaches a report. First used for a seagrass survey in Timor-Leste.</p></li>
@@ -139,6 +164,17 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
     <li><a href="https://stac-browser-wrapper.streamlit.app/">Disaster image finder</a><p>Finds open satellite images after a disaster and prepares them for OpenAerialMap.</p></li>
   </ul>
   <p class="note">I build these tools with AI coding assistants. I decide what they must do, check the results, and answer for them.</p>
+</div></section>
+
+<style>
+.end{padding-block:clamp(36px,5vw,64px)}.end h2{font-size:clamp(25px,2.6vw,32px)}.end p{margin-top:14px;max-width:62ch}
+.end a{display:inline-block;padding-block:9px;margin-right:22px}.end .go{font-weight:600}
+</style>
+<footer class="end"><div class="in">
+  <h2>Contact</h2>
+  <p>If your team wants to run its own mapping, or you have a question about one of these projects, send me a message on LinkedIn.</p>
+  <p>HOT published a profile of me in June 2026. Colleagues nominate the staff in that series.</p>
+  <p><a class="go" href="https://www.linkedin.com/in/adiatmad/">Message me on LinkedIn</a><a href="https://www.hotosm.org/en/news/staff-spotlight-series-dinar-adiatma/">Read HOT's profile of me</a></p>
 </div></footer>
 </body>
 </html>
